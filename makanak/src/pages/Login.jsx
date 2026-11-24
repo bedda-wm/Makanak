@@ -1,12 +1,11 @@
 import { useState } from 'react'
 import { Link, useNavigate, useSearchParams } from 'react-router-dom'
-import signinLeft from '../assets/signin_left.png'
-import signinRight from '../assets/signin_right.png'
 import iconFacebook from '../assets/f.png'
 import iconGoogle from '../assets/g.png'
 import { useAuth } from '../context/useAuth'
 import { apiFetch, getApiErrorMessage } from '../lib/api'
 import { DESIGN_TOKENS } from '../constants/landingPage'
+import { Picture } from '../components/ui/Picture'
 
 /** Matches property flow / logo accent */
 const BRAND_GREEN = '#38C481'
@@ -107,19 +106,23 @@ export default function Login() {
   return (
     <div className="relative flex min-h-dvh flex-col">
       <div className="absolute inset-0 overflow-hidden">
-        <img
-          src={signinLeft}
+        <Picture
+          name="signin_left"
           alt=""
           aria-hidden
           className="absolute inset-0 h-full w-full object-cover object-center"
           style={{ clipPath: 'polygon(0 0, 0 100%, 100% 100%)' }}
+          sizes="100vw"
+          priority
         />
-        <img
-          src={signinRight}
+        <Picture
+          name="signin_right"
           alt=""
           aria-hidden
           className="absolute inset-0 h-full w-full object-cover object-center"
           style={{ clipPath: 'polygon(0 0, 100% 0, 100% 100%)' }}
+          sizes="100vw"
+          loading="eager"
         />
         <div className="absolute inset-0 bg-black/25" aria-hidden />
       </div>

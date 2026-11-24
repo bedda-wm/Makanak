@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
-import { landingAssetUrls } from '../../assets/landingAssets'
-import { DESIGN_TOKENS, fallbackImages } from '../../constants/landingPage'
-import { AssetImage, SmallPill } from '../landing/Primitives'
+import { DESIGN_TOKENS } from '../../constants/landingPage'
+import { SmallPill } from '../landing/Primitives'
+import { Picture } from '../ui/Picture'
 
 const MotionDiv = motion.div
 
@@ -62,18 +62,18 @@ export function BenefitReapSection() {
           className="relative flex min-h-[280px] items-center justify-center md:min-h-[360px]"
         >
           <div className="absolute inset-0 overflow-hidden rounded-[40px]">
-            <AssetImage
-              src={landingAssetUrls.iso2b}
+            <Picture
+              name="iso2b"
               alt=""
               className="h-full w-full object-cover"
-              fallback={fallbackImages.illustration}
+              sizes="(min-width: 768px) 560px, 100vw"
             />
           </div>
-          <AssetImage
-            src={landingAssetUrls.iso2}
+          <Picture
+            name="iso2"
             alt="AI-powered property automation"
             className="relative z-10 mx-auto w-full max-w-[560px] object-contain drop-shadow-[0_30px_60px_rgba(16,24,40,0.08)]"
-            fallback={fallbackImages.illustration}
+            sizes="560px"
           />
         </MotionDiv>
       </div>

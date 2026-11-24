@@ -1,13 +1,12 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { landingAssetUrls } from '../../assets/landingAssets'
-import { DESIGN_TOKENS, fallbackImages } from '../../constants/landingPage'
+import { DESIGN_TOKENS } from '../../constants/landingPage'
 import {
-  AssetImage,
   BinaryPattern,
   StraightDivider,
   WorldNetworkGraphic,
 } from '../landing/Primitives'
+import { Picture } from '../ui/Picture'
 
 const MotionDiv = motion.div
 
@@ -21,11 +20,12 @@ export function LandingHeroSection() {
   return (
     <section className="relative isolate overflow-visible">
       <div className="absolute inset-0 overflow-hidden">
-        <AssetImage
-          src={landingAssetUrls.heroBg}
+        <Picture
+          name="hero-bg"
           alt="Luxury property background"
           className="h-full w-full min-h-full min-w-full scale-110 object-cover blur-[8px]"
-          fallback={fallbackImages.image}
+          sizes="100vw"
+          priority
         />
       </div>
       <div

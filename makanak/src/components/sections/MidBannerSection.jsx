@@ -1,8 +1,7 @@
 import { motion } from 'framer-motion'
-import lightBulbImg from '../../assets/Light Bulb.png'
-import { landingAssetUrls } from '../../assets/landingAssets'
-import { DESIGN_TOKENS, fallbackImages } from '../../constants/landingPage'
-import { AssetImage, StraightDivider } from '../landing/Primitives'
+import { DESIGN_TOKENS } from '../../constants/landingPage'
+import { StraightDivider } from '../landing/Primitives'
+import { Picture } from '../ui/Picture'
 
 const MotionDiv = motion.div
 
@@ -15,11 +14,11 @@ export function MidBannerSection() {
       />
       <StraightDivider top heightClass="h-14" />
       <div className="relative h-[300px] overflow-hidden md:h-[380px]">
-        <AssetImage
-          src={landingAssetUrls.midBanner}
+        <Picture
+          name="mid-banner"
           alt="Interior luxury property banner"
           className="absolute inset-0 h-full w-full min-h-full min-w-full scale-110 object-cover blur-[8px]"
-          fallback={fallbackImages.image}
+          sizes="(min-width: 768px) 1500px, 100vw"
         />
         <div
           className="absolute inset-0"
@@ -33,12 +32,10 @@ export function MidBannerSection() {
             transition={{ duration: 0.6 }}
             className="flex items-center justify-center"
           >
-            <img
-              src={lightBulbImg}
+            <Picture name="light-bulb"
               alt=""
               className="h-16 w-16 object-contain md:h-20 md:w-20"
-              aria-hidden
-            />
+              aria-hidden sizes="278px" />
           </MotionDiv>
         </div>
       </div>

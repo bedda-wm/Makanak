@@ -1,13 +1,11 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import btnFb from '../../assets/btn_fb.png'
-import btnGoogle from '../../assets/btn_google.png'
-import signupBg from '../../assets/signupb.png'
 import { useAuth } from '../../context/useAuth'
 import { apiFetch, getApiErrorMessage } from '../../lib/api'
 import { DESIGN_TOKENS, partnerLogos } from '../../constants/landingPage'
 import { BinaryPattern, GlassCard } from '../landing/Primitives'
+import { Picture } from '../ui/Picture'
 
 const MotionDiv = motion.div
 
@@ -128,11 +126,12 @@ export function PricingSignupSection() {
           className="relative mx-auto w-full max-w-[520px]"
         >
           <div className="relative isolate overflow-hidden rounded-[24px]">
-            <img
-              src={signupBg}
+            <Picture
+              name="signupb"
               alt=""
               aria-hidden
               className="pointer-events-none absolute inset-0 z-0 h-full w-full min-h-full object-cover object-center select-none"
+              sizes="(min-width: 768px) 800px, 100vw"
             />
             <GlassCard
               className="relative z-10 overflow-hidden p-8"
@@ -224,10 +223,10 @@ export function PricingSignupSection() {
               </div>
               <div className="mx-auto grid max-w-sm grid-cols-2 gap-3">
                 <button type="button" className="block w-full overflow-hidden rounded-md p-0 ring-0">
-                  <img src={btnFb} alt="Sign in with Facebook" className="block h-auto w-full" />
+                  <Picture name="btn_fb" alt="Sign in with Facebook" className="block h-auto w-full" sizes="403px" />
                 </button>
                 <button type="button" className="block w-full overflow-hidden rounded-md p-0 ring-0">
-                  <img src={btnGoogle} alt="Sign in with Google" className="block h-auto w-full" />
+                  <Picture name="btn_google" alt="Sign in with Google" className="block h-auto w-full" sizes="662px" />
                 </button>
               </div>
               <p

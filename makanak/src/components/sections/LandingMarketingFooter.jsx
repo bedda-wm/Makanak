@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
-import { landingAssetUrls } from '../../assets/landingAssets'
-import { DESIGN_TOKENS, assetPaths, fallbackImages } from '../../constants/landingPage'
-import { AssetImage, AssetIcon, Logo } from '../landing/Primitives'
+import { DESIGN_TOKENS, assetPaths } from '../../constants/landingPage'
+import { AssetIcon, Logo } from '../landing/Primitives'
+import { Picture } from '../ui/Picture'
 
 const footerColumns = [
   { title: 'Product', items: ['App', 'Demo', 'FAQ', 'API'] },
@@ -18,11 +18,11 @@ export function LandingMarketingFooter() {
       style={{ backgroundColor: '#0B1020' }}
     >
       <div className="absolute inset-0 opacity-25">
-        <AssetImage
-          src={landingAssetUrls.midBanner}
+        <Picture
+          name="mid-banner"
           alt="Footer background"
           className="h-full w-full object-cover"
-          fallback={fallbackImages.image}
+          sizes="100vw"
         />
       </div>
       <div

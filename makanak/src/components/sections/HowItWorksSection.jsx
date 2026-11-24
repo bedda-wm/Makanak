@@ -1,14 +1,14 @@
 import { motion } from 'framer-motion'
-import arrowImg from '../../assets/arrow.png'
 import { DESIGN_TOKENS, stats } from '../../constants/landingPage'
-
-const MotionDiv = motion.div
 import {
   AssetIcon,
   BinaryPattern,
   ScriptTitle,
   AccentUnderline,
 } from '../landing/Primitives'
+import { Picture } from '../ui/Picture'
+
+const MotionDiv = motion.div
 
 export function HowItWorksSection() {
   return (
@@ -23,14 +23,12 @@ export function HowItWorksSection() {
             animate={{ rotate: [0, 1.5, 0], y: [0, 2, 0] }}
             transition={{ duration: 6, repeat: Infinity }}
           >
-            <img
-              src={arrowImg}
+            <Picture name="arrow"
               alt=""
               width={93}
               height={171}
               className="h-[171px] w-[93px] max-w-none object-contain pl-0 -my-[81px] -mx-[30px] -rotate-12"
-              aria-hidden
-            />
+              aria-hidden sizes="534px" />
           </MotionDiv>
         </div>
 

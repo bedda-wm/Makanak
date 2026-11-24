@@ -2,10 +2,6 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import bathImg from '../assets/bath.png'
 import bedImg from '../assets/bed.png'
-import pd1 from '../assets/pd-1.png'
-import pd2 from '../assets/pd-2.png'
-import pd3 from '../assets/pd-3.png'
-import pd4 from '../assets/pd-4.png'
 import { DESIGN_TOKENS } from '../constants/landingPage'
 import {
   DEFAULT_CITY,
@@ -15,6 +11,7 @@ import {
 } from '../constants/propertyFormPlaceholders'
 import { useAuth } from '../context/useAuth'
 import { apiFetch, getApiErrorMessage } from '../lib/api'
+import { Picture } from '../components/ui/Picture'
 
 /** Darker, semi-transparent panel over the step-specific page background */
 const FORM_PANEL_BG = 'rgba(0, 1, 28, 0.88)'
@@ -23,7 +20,7 @@ const ACCENT = '#38C481'
 const ACCENT_DEEP = '#2a9e63'
 const ACCENT_GLOW = 'rgba(56, 196, 129, 0.4)'
 
-const PAGE_BG_BY_STEP = { 1: pd1, 2: pd2, 3: pd3, 4: pd4 }
+const PAGE_BG_BY_STEP = { 1: 'pd-1', 2: 'pd-2', 3: 'pd-3', 4: 'pd-4' }
 
 const AREA_MIN = 15
 const AREA_MAX = 800
@@ -293,19 +290,21 @@ export default function PropertyDetailsForm() {
     setActiveStep(id)
   }
 
-  const pageBackgroundSrc = predicting ? pd4 : PAGE_BG_BY_STEP[activeStep]
+  const pageBackgroundSrc = predicting ? 'pd-4' : PAGE_BG_BY_STEP[activeStep]
 
   const loginReturn = `/login?returnUrl=${encodeURIComponent('/property-details')}`
 
   return (
     <div className="relative flex min-h-dvh flex-col">
       <div className="absolute inset-0 overflow-hidden">
-        <img
+        <Picture
           key={pageBackgroundSrc}
-          src={pageBackgroundSrc}
+          name={pageBackgroundSrc}
           alt=""
           aria-hidden
           className="h-full w-full object-cover object-center"
+          sizes="100vw"
+          priority
         />
         <div className="absolute inset-0 bg-black/35" aria-hidden />
       </div>

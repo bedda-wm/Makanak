@@ -1,0 +1,490 @@
+{
+  "hero-bg": {
+    "width": 1280,
+    "height": 853,
+    "avif": [
+      {
+        "w": 640,
+        "file": "hero-bg-640.avif"
+      },
+      {
+        "w": 960,
+        "file": "hero-bg-960.avif"
+      },
+      {
+        "w": 1280,
+        "file": "hero-bg-1280.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 640,
+        "file": "hero-bg-640.webp"
+      },
+      {
+        "w": 960,
+        "file": "hero-bg-960.webp"
+      },
+      {
+        "w": 1280,
+        "file": "hero-bg-1280.webp"
+      }
+    ],
+    "hasAlpha": false,
+    "color": "#080818"
+  },
+  "hero-map": {
+    "width": 1440,
+    "height": 1440,
+    "avif": [
+      {
+        "w": 720,
+        "file": "hero-map-720.avif"
+      },
+      {
+        "w": 1440,
+        "file": "hero-map-1440.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 720,
+        "file": "hero-map-720.webp"
+      },
+      {
+        "w": 1440,
+        "file": "hero-map-1440.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#080808"
+  },
+  "iso1": {
+    "width": 1040,
+    "height": 722,
+    "avif": [
+      {
+        "w": 520,
+        "file": "iso1-520.avif"
+      },
+      {
+        "w": 1040,
+        "file": "iso1-1040.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 520,
+        "file": "iso1-520.webp"
+      },
+      {
+        "w": 1040,
+        "file": "iso1-1040.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#080808"
+  },
+  "iso2": {
+    "width": 1040,
+    "height": 1040,
+    "avif": [
+      {
+        "w": 520,
+        "file": "iso2-520.avif"
+      },
+      {
+        "w": 1040,
+        "file": "iso2-1040.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 520,
+        "file": "iso2-520.webp"
+      },
+      {
+        "w": 1040,
+        "file": "iso2-1040.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#080808"
+  },
+  "iso1b": {
+    "width": 1100,
+    "height": 1100,
+    "avif": [
+      {
+        "w": 560,
+        "file": "iso1b-560.avif"
+      },
+      {
+        "w": 1100,
+        "file": "iso1b-1100.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 560,
+        "file": "iso1b-560.webp"
+      },
+      {
+        "w": 1100,
+        "file": "iso1b-1100.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#080808"
+  },
+  "iso2b": {
+    "width": 1100,
+    "height": 1100,
+    "avif": [
+      {
+        "w": 560,
+        "file": "iso2b-560.avif"
+      },
+      {
+        "w": 1100,
+        "file": "iso2b-1100.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 560,
+        "file": "iso2b-560.webp"
+      },
+      {
+        "w": 1100,
+        "file": "iso2b-1100.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#080808"
+  },
+  "mid-banner": {
+    "width": 1500,
+    "height": 958,
+    "avif": [
+      {
+        "w": 768,
+        "file": "mid-banner-768.avif"
+      },
+      {
+        "w": 1500,
+        "file": "mid-banner-1500.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 768,
+        "file": "mid-banner-768.webp"
+      },
+      {
+        "w": 1500,
+        "file": "mid-banner-1500.webp"
+      }
+    ],
+    "hasAlpha": false,
+    "color": "#988888"
+  },
+  "signupb": {
+    "width": 1600,
+    "height": 1746,
+    "avif": [
+      {
+        "w": 800,
+        "file": "signupb-800.avif"
+      },
+      {
+        "w": 1600,
+        "file": "signupb-1600.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 800,
+        "file": "signupb-800.webp"
+      },
+      {
+        "w": 1600,
+        "file": "signupb-1600.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#080808"
+  },
+  "signin_left": {
+    "width": 1920,
+    "height": 1086,
+    "avif": [
+      {
+        "w": 960,
+        "file": "signin_left-960.avif"
+      },
+      {
+        "w": 1920,
+        "file": "signin_left-1920.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 960,
+        "file": "signin_left-960.webp"
+      },
+      {
+        "w": 1920,
+        "file": "signin_left-1920.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#685838"
+  },
+  "signin_right": {
+    "width": 1920,
+    "height": 1086,
+    "avif": [
+      {
+        "w": 960,
+        "file": "signin_right-960.avif"
+      },
+      {
+        "w": 1920,
+        "file": "signin_right-1920.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 960,
+        "file": "signin_right-960.webp"
+      },
+      {
+        "w": 1920,
+        "file": "signin_right-1920.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#182828"
+  },
+  "pd-1": {
+    "width": 1600,
+    "height": 1021,
+    "avif": [
+      {
+        "w": 768,
+        "file": "pd-1-768.avif"
+      },
+      {
+        "w": 1600,
+        "file": "pd-1-1600.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 768,
+        "file": "pd-1-768.webp"
+      },
+      {
+        "w": 1600,
+        "file": "pd-1-1600.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#585858"
+  },
+  "pd-2": {
+    "width": 1600,
+    "height": 1021,
+    "avif": [
+      {
+        "w": 768,
+        "file": "pd-2-768.avif"
+      },
+      {
+        "w": 1600,
+        "file": "pd-2-1600.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 768,
+        "file": "pd-2-768.webp"
+      },
+      {
+        "w": 1600,
+        "file": "pd-2-1600.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#484838"
+  },
+  "pd-3": {
+    "width": 1600,
+    "height": 1021,
+    "avif": [
+      {
+        "w": 768,
+        "file": "pd-3-768.avif"
+      },
+      {
+        "w": 1600,
+        "file": "pd-3-1600.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 768,
+        "file": "pd-3-768.webp"
+      },
+      {
+        "w": 1600,
+        "file": "pd-3-1600.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#081818"
+  },
+  "pd-4": {
+    "width": 1600,
+    "height": 1021,
+    "avif": [
+      {
+        "w": 768,
+        "file": "pd-4-768.avif"
+      },
+      {
+        "w": 1600,
+        "file": "pd-4-1600.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 768,
+        "file": "pd-4-768.webp"
+      },
+      {
+        "w": 1600,
+        "file": "pd-4-1600.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#688838"
+  },
+  "result-bg": {
+    "width": 1280,
+    "height": 845,
+    "avif": [
+      {
+        "w": 640,
+        "file": "result-bg-640.avif"
+      },
+      {
+        "w": 1280,
+        "file": "result-bg-1280.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 640,
+        "file": "result-bg-640.webp"
+      },
+      {
+        "w": 1280,
+        "file": "result-bg-1280.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#281818"
+  },
+  "arrow": {
+    "width": 534,
+    "height": 754,
+    "avif": [
+      {
+        "w": 534,
+        "file": "arrow-534.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 534,
+        "file": "arrow-534.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#080808"
+  },
+  "btn_google": {
+    "width": 662,
+    "height": 160,
+    "avif": [
+      {
+        "w": 662,
+        "file": "btn_google-662.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 662,
+        "file": "btn_google-662.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#4888f8"
+  },
+  "btn_fb": {
+    "width": 403,
+    "height": 102,
+    "avif": [
+      {
+        "w": 403,
+        "file": "btn_fb-403.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 403,
+        "file": "btn_fb-403.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#4858b8"
+  },
+  "underline": {
+    "width": 456,
+    "height": 108,
+    "avif": [
+      {
+        "w": 456,
+        "file": "underline-456.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 456,
+        "file": "underline-456.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#080808"
+  },
+  "light-bulb": {
+    "width": 278,
+    "height": 372,
+    "avif": [
+      {
+        "w": 278,
+        "file": "light-bulb-278.avif"
+      }
+    ],
+    "webp": [
+      {
+        "w": 278,
+        "file": "light-bulb-278.webp"
+      }
+    ],
+    "hasAlpha": true,
+    "color": "#f8c808"
+  }
+}

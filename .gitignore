@@ -27,6 +27,13 @@ __pycache__/
 # Vercel
 .vercel/
 
+# Original un-optimized photography. Kept out of the repo because the shipped
+# AVIF/WebP variants in makanak/src/assets/generated/ are generated from it.
+# Restore it when you need to re-run `npm run images`:
+#   git checkout db67af4 -- makanak/src/assets
+#   mkdir -p makanak/assets-src && mv makanak/src/assets/*.png makanak/src/assets/*.jpg makanak/src/assets/*.webp makanak/assets-src/
+makanak/assets-src/
+
 # Templates and public build config are tracked on purpose.
 # These negations must stay last so nothing above re-ignores them.
 !.env.example

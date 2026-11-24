@@ -1,8 +1,7 @@
 import { motion } from 'framer-motion'
-import { landingAssetUrls } from '../../assets/landingAssets'
 import logoImg from '../../assets/logo.png'
-import underlineImg from '../../assets/underline.png'
 import { DESIGN_TOKENS, fallbackImages } from '../../constants/landingPage'
+import { Picture } from '../ui/Picture'
 
 const MotionDiv = motion.div
 
@@ -106,14 +105,12 @@ export function ScriptTitle({ children }) {
 
 export function AccentUnderline() {
   return (
-    <img
-      src={underlineImg}
+    <Picture name="underline"
       alt=""
       width={456}
       height={108}
       className="pointer-events-none absolute -bottom-7 left-1/2 w-[116px] max-w-none -translate-x-1/2 object-contain object-bottom select-none"
-      aria-hidden
-    />
+      aria-hidden sizes="456px" />
   )
 }
 
@@ -170,11 +167,11 @@ export function WorldNetworkGraphic() {
         className="absolute inset-[8%] rounded-full blur-3xl"
         style={{ backgroundColor: 'rgba(19,222,194,0.10)' }}
       />
-      <AssetImage
-        src={landingAssetUrls.heroMap}
+      <Picture
+        name="hero-map"
         alt="World map network graphic"
         className="relative h-[min(680px,68vh)] w-auto max-h-[720px] max-w-full object-contain object-right"
-        fallback={fallbackImages.illustration}
+        sizes="720px"
       />
     </MotionDiv>
   )

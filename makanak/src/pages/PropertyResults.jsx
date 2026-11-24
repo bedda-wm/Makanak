@@ -1,9 +1,9 @@
 import { useMemo } from 'react'
 import { Link, Navigate, useLocation } from 'react-router-dom'
-import resultBg from '../assets/result-bg.png'
 import { DESIGN_TOKENS } from '../constants/landingPage'
 import { DubizzleListingsLink } from '../components/DubizzleListingsLink'
 import { PLACEHOLDER_AMENITIES } from '../constants/propertyFormPlaceholders'
+import { Picture } from '../components/ui/Picture'
 
 const ACCENT = '#38C481'
 
@@ -100,7 +100,13 @@ export default function PropertyResults() {
   return (
     <div className="relative min-h-dvh text-white">
       <div className="absolute inset-0">
-        <img src={resultBg} alt="" className="h-full w-full object-cover" />
+        <Picture
+          name="result-bg"
+          alt=""
+          className="h-full w-full object-cover"
+          sizes="100vw"
+          priority
+        />
         <div className="absolute inset-0 bg-gradient-to-b from-[#030818]/95 via-[#0a1628]/92 to-[#020617]/95" />
       </div>
 

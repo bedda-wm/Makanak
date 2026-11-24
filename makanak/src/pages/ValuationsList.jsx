@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import resultBg from '../assets/result-bg.png'
 import { apiFetch, getApiErrorMessage } from '../lib/api'
 import { DESIGN_TOKENS } from '../constants/landingPage'
+import { Picture } from '../components/ui/Picture'
 
 const ACCENT = '#38C481'
 
@@ -52,7 +52,13 @@ export default function ValuationsList() {
   return (
     <div className="relative min-h-dvh text-white">
       <div className="absolute inset-0">
-        <img src={resultBg} alt="" className="h-full w-full object-cover" />
+        <Picture
+          name="result-bg"
+          alt=""
+          className="h-full w-full object-cover"
+          sizes="100vw"
+          priority
+        />
         <div className="absolute inset-0 bg-gradient-to-b from-[#030b1f]/95 via-[#061433]/92 to-[#020617]/95" />
         <div
           className="absolute inset-0 bg-[radial-gradient(ellipse_100%_60%_at_50%_0%,rgba(30,80,140,0.2),transparent_50%)]"
