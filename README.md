@@ -18,25 +18,25 @@ The API is served from the same origin under `/api` — for example
 ### Hero Section
 
 <p align="center">
-  <img src="assets/hero.png" width="900" alt="Landing Page">
+  <img src="assets/hero.webp" width="900" alt="Landing Page">
 </p>
 
 ### Property Details Form
 
 <p align="center">
-  <img src="assets/property-details.png" width="900" alt="Property Details">
+  <img src="assets/property-details.webp" width="900" alt="Property Details">
 </p>
 
 ### Property Valuation Result
 
 <p align="center">
-  <img src="assets/result.png" width="900" alt="Prediction Result">
+  <img src="assets/result.webp" width="900" alt="Prediction Result">
 </p>
 
 ### User Authentication
 
 <p align="center">
-  <img src="assets/login.png" width="900" alt="Login Page">
+  <img src="assets/login.webp" width="900" alt="Login Page">
 </p>
 
 ---
